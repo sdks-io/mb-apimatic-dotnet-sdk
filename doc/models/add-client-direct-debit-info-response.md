@@ -1,0 +1,29 @@
+
+# Add Client Direct Debit Info Response
+
+## Structure
+
+`AddClientDirectDebitInfoResponse`
+
+## Fields
+
+| Name | Type | Tags | Description |
+|  --- | --- | --- | --- |
+| `ClientId` | `string` | Optional | The ID of the client being updated |
+| `NameOnAccount` | `string` | Optional | The name on the bank account being added |
+| `RoutingNumber` | `string` | Optional | The routing number of the bank account being added |
+| `AccountNumber` | `string` | Optional | The bank account number |
+| `AccountType` | `string` | Optional | The account type.<br><br>Possible values:<br><br>* Checking<br>* Savings |
+
+## Example (as JSON)
+
+```json
+{
+  "ClientId": "ClientId8",
+  "NameOnAccount": "NameOnAccount8",
+  "RoutingNumber": "RoutingNumber2",
+  "AccountNumber": "AccountNumber2",
+  "AccountType": "AccountType8"
+}
+```
+
